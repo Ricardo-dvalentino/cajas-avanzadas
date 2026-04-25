@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.tarjeta {
+    width: 200px;
+    border: 2px solid #C9A24A;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #C9A24A;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    margin-bottom: 15px;
+}
+
+.tarjeta button {
+    background-color: #C9A24A;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.tarjeta button a{
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.tarjeta button:hover {
+    background-color: #a8822f;
+}
